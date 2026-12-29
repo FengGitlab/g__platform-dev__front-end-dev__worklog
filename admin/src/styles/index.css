@@ -1,0 +1,218 @@
+@import './transition.css';
+
+html,body{
+    margin: 0;
+    height:100%;
+}
+a {
+    text-decoration:none;
+}
+li,ol,ul {
+    list-style: none
+}
+
+dd,dl {
+    margin: auto
+}
+::-webkit-scrollbar {
+  width: 5px;
+  height: 0px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #DAE4FE;
+  border-radius: 5px;
+  border-right: 1px solid transparent;
+}
+.addDataDialog .el-dialog__header {
+  text-align: left;
+}
+.addDataDialog .el-dialog__header .el-dialog__title {
+  color: #277ddb;
+  font-weight: 600;
+  font-size: 16px;
+}
+.form-textarea .el-form-item__content{
+  height: auto;
+}
+.addDataDialog .el-form input {
+  border: none;
+  background-color: #e5f0ff;
+}
+.addDataDialog .el-form textarea {
+  border: none;
+  background-color: #e5f0ff;
+}
+.addDataDialog .formItem2 {
+  display: inline-block;
+  width: 48%;
+  margin-right: 4%;
+}
+.addDataDialog .formItem3 {
+  display: inline-block;
+  width: 38%;
+  margin-right: 2%;
+}
+.addDataDialog .formItem3-2 {
+  float: right;
+  width: 60%;
+}
+.addDataDialog .formItem2-2 {
+  float: right;
+  margin-right: 0;
+}
+
+.filter-container {
+  width: 98%;
+  padding: 20px 0 10px 0;
+  margin: 0 auto;
+  text-align: left;
+}
+.table-container {
+  width: 98%;
+  margin: 0 auto;
+}
+.el-date-editor.el-input{
+  width: 100%;
+}
+.addDataDialog .el-select__tags input.el-select__input{
+  background-color: transparent;
+}
+.addDataDialog .el-dialog__body img{
+  max-width: 100%;
+}
+.previewText.el-message-box{
+  width:auto;
+  max-width: 800px;
+  min-width:350px;
+}
+.previewText ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.previewText ::-webkit-scrollbar-track {
+  background-color: #fff;
+}
+
+.previewText ::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 5px;
+  border-right: 2px solid #fff;
+}
+.previewText.el-message-box img{
+  max-width: 100%;
+}
+.previewText.el-message-box .el-message-box__content{
+  max-height: 800px;
+  overflow: auto;
+}
+.previewText.el-message-box .el-message-box__title{
+  color: #277ddb;
+  font-weight: 600;
+  font-size: 16px;
+}
+.addDataDialog .el-input.is-disabled .el-input__inner{
+  background-color:  #e5f0ff;
+  color: #606266;
+}
+.uploadItem .el-form-item__content {
+  height: 33px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.uploadItem input {
+  height: 32px;
+  width: 310px;
+  padding: 0 10px;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+.uploadItem .file {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.uploadItem .fileText {
+  position: absolute;
+  left: 0;
+  z-index: 0;
+  padding-right: 30px;
+  width: 320px;
+  box-sizing: border-box;
+}
+.uploadItem .fileCue {
+  position: absolute;
+  right: 110px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.el-icon-check {
+  color: #67c23a;
+}
+.el-icon-close {
+  color: #f56c6c;
+}
+.el-form-item__content {
+  height: 33px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.addDataDialog .el-dialog__body .el-transfer{
+  display: flex;
+  justify-content: center;
+}
+.addDataDialog .el-dialog__body .el-transfer .el-transfer__buttons{
+  display: flex;
+  flex-direction: column ;
+  justify-content: center;
+}
+.listTable{
+  height:calc(100% - 50px);
+}
+.listTable .el-table__body-wrapper{
+  height:calc(100% - 37px);
+  overflow: auto;
+}
+.listTable .el-table__header-wrapper .has-gutter tr th .cell {
+  border-right: 1px solid #c9e0fd;
+}
+
+.listTable .el-table__column-filter-trigger {
+  line-height: 20px;
+  margin-left: 10px;
+}
+
+.listTable .el-table th>.cell.highlight {
+  color: #277ddb;
+  font-weight: 600;
+}
+.listTable .el-table__header-wrapper .has-gutter tr th {
+  background-color: #ecf3f9;
+  color: #277ddb;
+  font-weight: 400;
+}
+.addDataDialog .el-icon-remove-outline {
+  font-size: 16px;
+  color: #F56C6C;
+  cursor: pointer;
+  font-weight: 600;
+}
+.addDataDialog .el-icon-circle-plus-outline {
+  font-size: 16px;
+  color: #409EFF;
+  font-weight: 600;
+}
+.addDataDialog .addBtn{
+  text-align: center;
+}

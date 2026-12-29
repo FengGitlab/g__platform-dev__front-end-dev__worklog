@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="./static/favicon.ico">
+    <title>欧比特卫星大数据日志系统</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+    <script>
+      let _href=window.location.href;
+      if(/Android|webOS|iPhone|iPod|iPad|BlackBerry/i.test(navigator.userAgent)) {
+        if(!(_href.indexOf('_m')>-1||_href.indexOf('mobile')>-1)){
+          window.location.href="#/mobile";
+          console.log(window.location.href);
+        }
+      } else {
+        if(_href.indexOf('_m')>-1||_href.indexOf('mobile')>-1){
+          window.location.href="#/index";
+        }
+      }
+    </script>
+  </body>
+</html>

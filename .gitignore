@@ -1,0 +1,11 @@
+.svn/
+node_modules/
+target/
+dist/
+.idea/
+.vscode/
+__pycache__/
+*.class
+*.pyc
+*.log
+*.tmp
